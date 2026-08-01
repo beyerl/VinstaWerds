@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "name": "VinstaWerds Dark Mode",
+  "version": "0.2.0",
+  "description": "Restyles every page with a selectable color theme (black/yellow, VS Code Dark/Light, CRT), with an optional declutter mode.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "permissions": [
+    "storage",
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  "browser_action": {
+    "default_title": "VinstaWerds Dark Mode",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vinstawerds-darkmode@orca-software.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        background-color: black;
+        color: yellow;
+        font-family: system-ui, sans-serif;
+        min-width: 260px;
+        padding: 12px;
+        margin: 0;
+      }
+      h1 {
+        font-size: 14px;
+        margin: 0 0 10px;
+      }
+      .field {
+        margin-bottom: 12px;
+      }
+      .field > label {
+        display: block;
+        font-size: 12px;
+        margin-bottom: 4px;
+      }
+      select {
+        width: 100%;
+        background-color: #1f1f1f;
+        color: yellow;
+        border: 1px solid #555;
+        border-radius: 4px;
+        padding: 5px;
+        font-size: 13px;
+      }
+      label.check {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        font-size: 13px;
+        cursor: pointer;
+      }
+      .hint {
+        font-size: 11px;
+        opacity: 0.8;
+        margin: 6px 0 0 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>VinstaWerds Dark Mode</h1>
+
+    <div class="field">
+      <label for="theme">Color theme</label>
+      <select id="theme">
+        <option value="vinstawerds">VinstaWerds (black / yellow)</option>
+        <option value="vscode-dark">VS Code Dark 2026</option>
+        <option value="vscode-light">VS Code Light 2026</option>
+        <option value="crt">Cathode Ray (green phosphor)</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="check">
+        <input type="checkbox" id="declutter" />
+        <span>Declutter page</span>
+      </label>
+      <p class="hint">
+        Removes aside elements and other content, keeping only the main
+        container in the middle of the page.
+      </p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
